@@ -6,7 +6,7 @@ Users can create the custom template in this path: **app/code/Mageplaza/BetterPo
 Ex: I create this file: **_custom/template.html_**
 
 * **STEP 2**: Access this path: **app/code/Mageplaza/BetterPopup/Block/Adminhtml/System/Config/Template.php**. 
-In get OptionTemplate function, users need to add an element in the array. Inside:
+In get OptionTemplate() function, users need to add an element in the array. Inside:
    * **label**: The name will be displayed in the configuration admin.
    * **popupHtml**: The path of your custom template is created.
    * **successHtml**: The path of success template (you can also customize it similarly)
