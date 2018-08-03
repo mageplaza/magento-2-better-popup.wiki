@@ -1,19 +1,19 @@
-In the module, we have provided 3 templates, but the user can add their own custom templates by following the instructions below:
+In this module, we have provided 3 templates; however, users can add their own custom templates by following the instructions below:
 
 * **STEP 1**: Create a custom template.
 
-Users can create the custom template in this path: **app/code/Mageplaza/BetterPopup/view/frontend/templates/popup/template** (Note: the format must be **.html**) and add content which you want show on the popup.
+Users can create the custom template in this path: **app/code/Mageplaza/BetterPopup/view/frontend/templates/popup/template** (Note: the format must be **.html**) and add the content that you want to show on the popup.
 Ex: I create this file: **_custom/template.html_**
 
 * **STEP 2**: Access this path: **app/code/Mageplaza/BetterPopup/Block/Adminhtml/System/Config/Template.php**. 
-In getOptionTemplate() function, users needs to add an element in the array. Inside:
-   * **label**: The name will be displayed on configuration admin.
-   * **popupHtml**: The path of your custom template created.
+In getOptionTemplate() function, users need to add an element in the array. Inside:
+   * **label**: The name will be displayed in the configuration admin.
+   * **popupHtml**: The path of your custom template is created.
    * **successHtml**: The path of success template (you can also customize it similarly)
-   * **background**: Set background default when load template. 
-   * **textColor**: Set text color default when load 
-   * **width**: Set text width default when load template.
-   * **height**: Set text height default when load template. 
+   * **background**: Set the default background when loading the template. 
+   * **textColor**: Set the default text color when loading the template.
+   * **width**: Set the default text width when loading the template.
+   * **height**: Set the default text height when loading the template. 
 
 Ex: 
 ```
@@ -25,4 +25,4 @@ Ex:
 ```
 
 
-* Step 3: Save and look at the result.
+* Step 3: Save and view the result.
