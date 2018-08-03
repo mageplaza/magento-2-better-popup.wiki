@@ -7,12 +7,12 @@ Ex: I create this file: **_custom/template.html_**
 * **STEP 2**: Access this path: **app/code/Mageplaza/BetterPopup/Block/Adminhtml/System/Config/Template.php**
 In getOptionTemplate() function, users needs to add an element in the array. Inside:
    * **label**: The name will be displayed on configuration admin.
-   * **popupHtml**: the path html content of your custom template created.
-   * **successHtml**: the path html content of success template (you can also customize it similarly)
-   * **background**: set background default when load template. 
-   * **textColor**: set text color default when load 
-   * **width**: set text width default when load template.
-   * **height**: set text height default when load template. 
+   * **popupHtml**: The path of your custom template created.
+   * **successHtml**: The path of success template (you can also customize it similarly)
+   * **background**: Set background default when load template. 
+   * **textColor**: Set text color default when load 
+   * **width**: Set text width default when load template.
+   * **height**: Set text height default when load template. 
 
 Ex: 
 ```
