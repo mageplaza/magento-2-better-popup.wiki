@@ -5,7 +5,7 @@ In the module, we have provided 3 templates, but the user can add their own cust
 Users can create the custom template in this path: **app/code/Mageplaza/BetterPopup/view/frontend/templates/popup/template** (Note: the format must be **.html**) and add content which you want show on the popup.
 Ex: I create this file: **_custom/template.html_**
 
-* **STEP 2**: Access this path: **app/code/Mageplaza/BetterPopup/Block/Adminhtml/System/Config/Template.php**
+* **STEP 2**: Access this path: **app/code/Mageplaza/BetterPopup/Block/Adminhtml/System/Config/Template.php**. 
 In getOptionTemplate() function, users needs to add an element in the array. Inside:
    * **label**: The name will be displayed on configuration admin.
    * **popupHtml**: The path of your custom template created.
